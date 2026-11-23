@@ -114,18 +114,41 @@
           </article>
         </section>`;
         break;
-      case "storyboard":
-        content.innerHTML = `<section class="storyboard-section">
+      case "storyboard": {
+        content.innerHTML = `${page.frames.length ? `<section class="storyboard-section">
           <h2 class="content-heading">Pitched Storyboard</h2>
-          <div class="storyboard-board">${page.frames.map((frame) => mediaMarkup(frame, "story-frame")).join("")}</div>
-        </section>
+          <div class="storyboard-carousel">
+            <button class="storyboard-nav" type="button" data-storyboard-prev aria-label="Previous storyboard image">←</button>
+            <div class="storyboard-current">${mediaMarkup(page.frames[0], "story-frame")}</div>
+            <button class="storyboard-nav" type="button" data-storyboard-next aria-label="Next storyboard image">→</button>
+          </div>
+          <p class="storyboard-count" aria-live="polite">Page 1 of ${page.frames.length}</p>
+        </section>` : ""}
         ${page.video ? `<section class="video-section">
           <h2 class="content-heading">${escapeHTML(page.video.title)}</h2>
           <div class="storyboard-board">
             <figure class="story-frame video-frame">${videoMarkup(page.video)}</figure>
           </div>
         </section>` : ""}`;
+
+        if (page.frames.length) {
+          let currentFrameIndex = 0;
+          const updateFrame = () => {
+            content.querySelector(".storyboard-current").innerHTML = mediaMarkup(page.frames[currentFrameIndex], "story-frame");
+            content.querySelector(".storyboard-count").textContent = `Page ${currentFrameIndex + 1} of ${page.frames.length}`;
+          };
+
+          content.querySelector("[data-storyboard-prev]").addEventListener("click", () => {
+            currentFrameIndex = (currentFrameIndex - 1 + page.frames.length) % page.frames.length;
+            updateFrame();
+          });
+          content.querySelector("[data-storyboard-next]").addEventListener("click", () => {
+            currentFrameIndex = (currentFrameIndex + 1) % page.frames.length;
+            updateFrame();
+          });
+        }
         break;
+      }
       case "concepts":
         content.innerHTML = renderConcepts(page);
         break;
@@ -135,7 +158,13 @@
           <h2>${escapeHTML(page.title)}</h2>
           <p>${escapeHTML(page.note)}</p>
           ${mediaMarkup(page.media, "placeholder-art")}
-        </div>`;
+        </div>
+        ${page.video ? `<section class="video-section">
+          <h2 class="content-heading">${escapeHTML(page.video.title)}</h2>
+          <div class="storyboard-board">
+            <figure class="story-frame video-frame">${videoMarkup(page.video)}</figure>
+          </div>
+        </section>` : ""}`;
     }
   }
 

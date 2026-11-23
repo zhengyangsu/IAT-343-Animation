@@ -71,6 +71,11 @@ a { color: inherit; }
 .script-copy p:last-child { margin-bottom: 0; }
 .section-kicker { color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
 .storyboard-board { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(8px, 1.4vw, 18px); padding: clamp(10px, 2vw, 24px); }
+.storyboard-carousel { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: clamp(8px, 1.4vw, 18px); padding: clamp(10px, 2vw, 24px); }
+.storyboard-current { min-width: 0; }
+.storyboard-nav { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; color: var(--ink); background: var(--accent); font-size: 24px; cursor: pointer; }
+.storyboard-nav:hover, .storyboard-nav:focus-visible { background: #c9c0ad; outline: 2px solid var(--ink); outline-offset: 2px; }
+.storyboard-count { margin: 0; color: var(--muted); font-size: 12px; text-align: center; }
 .story-frame { width: 100%; height: auto; aspect-ratio: auto; min-height: 0; border: 0; background-color: transparent; }
 .story-frame img { width: 100%; height: auto; max-height: 70vh; object-fit: contain; object-position: top center; }
 .story-frame .media-link { height: auto; }

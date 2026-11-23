@@ -17,9 +17,9 @@ Put image files in this folder (or a subfolder such as `assets/`) and set the ma
 src: "assets/home-heist.png", alt: "Voxer and Linax during the robot heist"
 ```
 
-- **Pitched Storyboard** panels are ordered in the `frames` list. The pitch video is set by `video.youtubeId`.
+- **Pitched Storyboard** images are listed in `frames` and shown one at a time.
 - **Char/Enviro Concepts** art paths are on each concept entry.
 - **Precedents** holds the reference images and the source citation.
-- **Animatic** and **Final** use the same page shell and can be updated by changing their `note` and `media` fields.
+- **Animatic** and **Final** use the same page shell and can be updated by changing their `note` and `media` fields. The Animatic also supports a video set by `video.youtubeId`.
 
 Empty image fields show labeled placeholders until you add the source images.

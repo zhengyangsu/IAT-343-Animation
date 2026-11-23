@@ -43,15 +43,19 @@ window.PROJECT_CONTENT = {
     {
       id: "storyboard", figmaNode: "48:117", label: "Pitched Storyboard", title: "Pitched Storyboard", kind: "storyboard",
       frames: [
-        { src: "assets/storyboard/StoryBoard.png", alt: "Robot Heist pitched storyboard sheet with a sequence of animatic frames, camera notes, and action descriptions.", description: "Pitched storyboard sequence showing the heist, security-bot fights, and the final flash-drive mishap.", label: "Pitched Storyboard" }
-      ],
-      video: { title: "Storyboard Pitch", youtubeId: "S_lOCCfoRkY" }
+        { src: "assets/storyboard/343Storyboardpg1.png", alt: "Robot Heist storyboard, page 1 of 5.", label: "Storyboard page 1" },
+        { src: "assets/storyboard/343Storyboardpg2.png", alt: "Robot Heist storyboard, page 2 of 5.", label: "Storyboard page 2" },
+        { src: "assets/storyboard/343Storyboardpg3.png", alt: "Robot Heist storyboard, page 3 of 5.", label: "Storyboard page 3" },
+        { src: "assets/storyboard/343Storyboardpg4.png", alt: "Robot Heist storyboard, page 4 of 5.", label: "Storyboard page 4" },
+        { src: "assets/storyboard/343Storyboardpg5.png", alt: "Robot Heist storyboard, page 5 of 5.", label: "Storyboard page 5" }
+      ]
     },
 
     {
       id: "animatic", figmaNode: null, label: "Animatic", title: "Animatic", kind: "placeholder",
       note: "Animatic in progress. Add a video, sequence, or supporting notes when they’re ready.",
-      media: { src: "", alt: "", label: "Animatic preview" }
+      media: { src: "assets/storyboard/StoryBoard.png", alt: "Robot Heist pitched storyboard sheet with a sequence of animatic frames, camera notes, and action descriptions.", description: "Pitched storyboard sequence showing the heist, security-bot fights, and the final flash-drive mishap.", label: "Pitched Storyboard" },
+      video: { title: "Storyboard Pitch", youtubeId: "S_lOCCfoRkY" }
     },
     {
       id: "renders", figmaNode: null, label: "Final", title: "Final", kind: "placeholder",

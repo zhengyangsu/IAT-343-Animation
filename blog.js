@@ -8,16 +8,16 @@ window.BLOG = {
     title: "Building the world and its robots",
     date: "Nov 30, 2026",
     tag: "Development",
-    text: "We moved from concept sketches into 3D by checking the characters against a shared scale reference, blocking out silhouettes, and refining armor, joints, and poses. In parallel, the data-center took shape through corridor and room layouts, machinery, and lighting passes. Placing character models in the hallway helped us see how their proportions and action read in the environment.",
+    text: "We moved from concept sketches into 3D by checking the characters against a shared scale reference, blocking out silhouettes, and refining armor, joints, and poses. In parallel, the data-center took shape through corridor and room layouts, machinery, and lighting passes. Placing character models in the hallway helped us see how their proportions and action read in the environment. Completed in Maya and Arnold.",
     link: { href: "#development", label: "See development work" },
     src: "assets/development/corridor-modeling-wip.png",
     alt: "Wireframe character model placed in a detailed 3D data-center corridor."
   },
   {
-    title: "Next: animatic",
+    title: "Animatic",
     date: "Nov 21, 2026",
     tag: "Update",
-    text: "Animatic and final renders are in progress. Check back here for updates.",
+    text: "Animatic renders are in. Completed in Blender.",
     link: { href: "#animatic", label: "View the animatic" },
     src: "",
     alt: ""

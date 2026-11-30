@@ -5,6 +5,15 @@ window.BLOG = {
   intro: "Updates from the Robot Heist team as the project moves from concept to final animation.",
   posts: [
   {
+    title: "Building the world and its robots",
+    date: "Nov 30, 2026",
+    tag: "Development",
+    text: "We moved from concept sketches into 3D by checking the characters against a shared scale reference, blocking out silhouettes, and refining armor, joints, and poses. In parallel, the data-center took shape through corridor and room layouts, machinery, and lighting passes. Placing character models in the hallway helped us see how their proportions and action read in the environment.",
+    link: { href: "#development", label: "See development work" },
+    src: "assets/development/corridor-modeling-wip.png",
+    alt: "Wireframe character model placed in a detailed 3D data-center corridor."
+  },
+  {
     title: "The Robot Heist script",
     date: "Oct 17, 2026",
     tag: "Script",

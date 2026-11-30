@@ -1,6 +1,8 @@
 # Robot Heist website prototype
 
-Open `index.html` in a browser. The site uses one shared layout and switches pages with the top navigation. Page content scrolls within its own panel when it is taller than the available space.
+For a live preview while editing, open the project in VS Code, install the **Live Server** extension, and choose **Open with Live Server** from `index.html` (or select **Go Live** in the status bar). The browser refreshes when you save a file.
+
+Alternatively, run `python3 -m http.server 8000` from the project folder and open `http://localhost:8000`; refresh the browser after saving changes. The site uses one shared layout and switches pages with the top navigation. Page content scrolls within its own panel when it is taller than the available space.
 
 
 ## Editing text

@@ -166,7 +166,7 @@
         break;
       default:
         content.innerHTML = `<div class="placeholder-page">
-          <p class="section-kicker">Coming soon</p>
+          ${page.showComingSoon === false ? "" : '<p class="section-kicker">Coming soon</p>'}
           <h2>${escapeHTML(page.title)}</h2>
           <p>${escapeHTML(page.note)}</p>
           ${mediaMarkup(page.media, "placeholder-art")}

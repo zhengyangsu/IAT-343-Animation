@@ -74,6 +74,7 @@ window.PROJECT_CONTENT = {
     {
       id: "animatic", figmaNode: null, label: "Animatic", title: "Animatic", kind: "placeholder",
       note: "Animatic in progress. Add a video, sequence, or supporting notes when they’re ready.",
+      showComingSoon: false,
       media: { src: "assets/storyboard/StoryBoard.png", alt: "Robot Heist pitched storyboard sheet with a sequence of animatic frames, camera notes, and action descriptions.", description: "Pitched storyboard sequence showing the heist, security-bot fights, and the final flash-drive mishap.", label: "Pitched Storyboard" },
       video: { title: "Storyboard Pitch", youtubeId: "S_lOCCfoRkY" }
     },

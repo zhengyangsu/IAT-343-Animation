@@ -152,6 +152,18 @@
       case "concepts":
         content.innerHTML = renderConcepts(page);
         break;
+      case "development":
+        content.innerHTML = `<section class="concept-section">
+          <h2 class="content-heading">Development</h2>
+          <div class="concept-grid">${page.images.map((item) => `
+            <article class="concept-card">
+              ${mediaMarkup({ src: item.src, alt: item.alt, label: item.title }, "concept-art")}
+              <h3>${escapeHTML(item.title)}</h3>
+              <p>${escapeHTML(item.text)}</p>
+            </article>`).join("")}
+          </div>
+        </section>`;
+        break;
       default:
         content.innerHTML = `<div class="placeholder-page">
           <p class="section-kicker">Coming soon</p>

@@ -41,6 +41,26 @@ window.PROJECT_CONTENT = {
     },
 
     {
+      id: "development", figmaNode: null, label: "Development", title: "Development", kind: "development",
+      images: [
+        { title: "Character scale reference", text: "Scale reference comparing a human mannequin with the robot characters to check their proportions.", src: "assets/development/scale-reference.png", alt: "Front-view scale comparison of a human mannequin and three robot models." },
+        { title: "Sentrybot design notes", text: "Early Sentrybot proportion and joint-design notes, including proposed changes to its torso, head, limbs, and antenna.", src: "assets/development/sentrybot-design-notes.png", alt: "Multiple Sentrybot views annotated with proportion and joint-design notes." },
+        { title: "Voxer model WIP", text: "Early wireframe iteration of Voxer's heavy armored model in Maya.", src: "assets/development/voxer-model-wip.png", alt: "Wireframe view of a bulky armored robot model in a 3D modeling program." },
+        { title: "Industrial machinery render", text: "Work-in-progress render of a cyan sci-fi machinery asset against a reference background.", src: "assets/development/control-console-render.png", alt: "Cyan industrial machinery asset rendered in front of a reference background." },
+        { title: "Data-center environment WIP", text: "Wireframe work-in-progress of the data-center interior and floor layout.", src: "assets/development/server-room-render.png", alt: "Cyan data-center interior and floor layout shown in a 3D render." },
+        { title: "Data-center hallway lighting", text: "Lighting and material pass for a dark corridor inside the data center.", src: "assets/development/data-center-hallway-render.jpg", alt: "Dark blue sci-fi corridor with illuminated ceiling panels and industrial walls." },
+        { title: "Data-center room lighting", text: "Alternate interior render exploring brighter lighting and wall details.", src: "assets/development/data-center-room-render.jpg", alt: "Brightly lit sci-fi room with industrial wall panels and a large door." },
+        { title: "Angular security robot blockout", text: "Early low-poly blockout of the angular security robot.", src: "assets/development/sentrybot-model-wip.png", alt: "Gray low-poly angular robot model with large blade-like shoulder panels." },
+        { title: "Security robot pose test", text: "Pose test exploring a dynamic reach for the angular security robot.", src: "assets/development/irebot-pose-wip.png", alt: "Angular robot model in a dynamic pose with one arm reaching outward." },
+        { title: "Security robot model WIP", text: "Additional pose test refining the angular robot's silhouette and proportions.", src: "assets/development/irebot-model-wip.png", alt: "Angular robot model shown in a wide action pose from the side." },
+        { title: "Bipedal Sentrybot blockout", text: "Early blockout of a bipedal Sentrybot, before final details and materials.", src: "assets/development/bipedal-sentrybot-blockout.webp", alt: "Untextured bipedal robot blockout shown in a 3D viewport." },
+        { title: "Humanoid robot blockout", text: "Early blockout of a humanoid robot, testing its body and segmented limbs.", src: "assets/development/humanoid-robot-blockout.png", alt: "Untextured humanoid robot model with a screen-like torso and segmented limbs." },
+        { title: "Corridor scene modeling", text: "Maya scene check placing the character model inside the data-center corridor.", src: "assets/development/corridor-modeling-wip.png", alt: "Wireframe character model placed in a detailed 3D data-center corridor." },
+        { title: "Robot head design WIP", text: "Work-in-progress close-up of a robot head design, exploring panel shapes and accent colors.", src: "assets/development/robot-head-model-wip.webp", alt: "Close-up of a stylized teal robot head with dark panel lines and orange accents." }
+      ]
+    },
+
+    {
       id: "storyboard", figmaNode: "48:117", label: "Pitched Storyboard", title: "Pitched Storyboard", kind: "storyboard",
       frames: [
         { src: "assets/storyboard/343Storyboardpg1.png", alt: "Robot Heist storyboard, page 1 of 5.", label: "Storyboard page 1" },

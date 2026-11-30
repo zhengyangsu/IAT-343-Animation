@@ -19,6 +19,7 @@ src: "assets/home-heist.png", alt: "Voxer and Linax during the robot heist"
 
 - **Pitched Storyboard** images are listed in `frames` and shown one at a time.
 - **Char/Enviro Concepts** art paths are on each concept entry.
+- **Development** progress images, alt text, and descriptions are listed in the page's `images` array.
 - **Precedents** holds the reference images and the source citation.
 - **Animatic** and **Final** use the same page shell and can be updated by changing their `note` and `media` fields. The Animatic also supports a video set by `video.youtubeId`.
 

@@ -54,9 +54,9 @@ window.PROJECT_CONTENT = {
         { title: "Security robot pose test", text: "Pose test exploring a dynamic reach for the angular security robot.", src: "assets/development/irebot-pose-wip.png", alt: "Angular robot model in a dynamic pose with one arm reaching outward." },
         { title: "Security robot model WIP", text: "Additional pose test refining the angular robot's silhouette and proportions.", src: "assets/development/irebot-model-wip.png", alt: "Angular robot model shown in a wide action pose from the side." },
         { title: "Bipedal Sentrybot blockout", text: "Early blockout of a bipedal Sentrybot, before final details and materials.", src: "assets/development/bipedal-sentrybot-blockout.webp", alt: "Untextured bipedal robot blockout shown in a 3D viewport." },
-        { title: "Humanoid robot blockout", text: "Early blockout of a humanoid robot, testing its body and segmented limbs.", src: "assets/development/humanoid-robot-blockout.png", alt: "Untextured humanoid robot model with a screen-like torso and segmented limbs." },
+        { title: "Linux robot blockout", text: "Early blockout of a humanoid robot, testing its body and segmented limbs.", src: "assets/development/humanoid-robot-blockout.png", alt: "Untextured humanoid robot model with a screen-like torso and segmented limbs." },
         { title: "Corridor scene modeling", text: "Maya scene check placing the character model inside the data-center corridor.", src: "assets/development/corridor-modeling-wip.png", alt: "Wireframe character model placed in a detailed 3D data-center corridor." },
-        { title: "Robot head design WIP", text: "Work-in-progress close-up of a robot head design, exploring panel shapes and accent colors.", src: "assets/development/robot-head-model-wip.webp", alt: "Close-up of a stylized teal robot head with dark panel lines and orange accents." }
+        { title: "Voxer Body WIP", text: "Work-in-progress close-up of early Voxer chest design, exploring panel shapes and accent colors.", src: "assets/development/robot-head-model-wip.webp", alt: "Close-up of a stylized teal robot head with dark panel lines and orange accents." }
       ]
     },
 

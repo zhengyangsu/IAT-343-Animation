@@ -14,11 +14,11 @@ window.BLOG = {
     alt: "Wireframe character model placed in a detailed 3D data-center corridor."
   },
   {
-    title: "The Robot Heist script",
-    date: "Oct 17, 2026",
-    tag: "Script",
-    text: "Linax and Voxer break into a secure data facility to steal vital intel. Linax hacks the mainframe while Voxer fights off waves of Sentrybots, until Irebot's stray blast destroys the disk.",
-    link: { href: "#script", label: "Read the full script" },
+    title: "Next: animatic",
+    date: "Nov 21, 2026",
+    tag: "Update",
+    text: "Animatic and final renders are in progress. Check back here for updates.",
+    link: { href: "#animatic", label: "View the animatic" },
     src: "",
     alt: ""
   },
@@ -39,10 +39,11 @@ window.BLOG = {
     alt: "Robot Heist pitched storyboard sheet."
   },
   {
-    title: "Next: animatic",
-    date: "Oct 23, 2026",
-    tag: "Update",
-    text: "Animatic and final renders are in progress. Check back here for updates.",
+    title: "The Robot Heist script",
+    date: "Oct 17, 2026",
+    tag: "Script",
+    text: "Linax and Voxer break into a secure data facility to steal vital intel. Linax hacks the mainframe while Voxer fights off waves of Sentrybots, until Irebot's stray blast destroys the disk.",
+    link: { href: "#script", label: "Read the full script" },
     src: "",
     alt: ""
   }

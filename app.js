@@ -91,10 +91,13 @@
 
     switch (page.kind) {
       case "blog":
+        const sortedPosts = [...blog.posts].sort((a, b) =>
+          Date.parse(b.date) - Date.parse(a.date)
+        );
         content.innerHTML = `<section class="blog-section">
           <h2 class="content-heading">${escapeHTML(blog.title || "Blog")}</h2>
           <p class="blog-intro">${escapeHTML(blog.intro || "")}</p>
-          <div class="blog-list">${blog.posts.map((post) => `
+          <div class="blog-list">${sortedPosts.map((post) => `
             <article class="blog-post">
               ${post.src ? mediaMarkup({ src: post.src, alt: post.alt, label: post.title }, "blog-art") : ""}
               <div class="blog-body">

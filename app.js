@@ -187,8 +187,8 @@
         content.innerHTML = `<div class="placeholder-page">
           ${page.showComingSoon === false ? "" : '<p class="section-kicker">Coming soon</p>'}
           <h2>${escapeHTML(page.title)}</h2>
-          <p>${escapeHTML(page.note)}</p>
-          ${mediaMarkup(page.media, "placeholder-art")}
+          ${page.note ? `<p>${escapeHTML(page.note)}</p>` : ""}
+          ${page.media ? mediaMarkup(page.media, "placeholder-art") : ""}
         </div>
         ${page.video ? `<section class="video-section">
           <h2 class="content-heading">${escapeHTML(page.video.title)}</h2>

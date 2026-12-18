@@ -9,7 +9,16 @@ window.PROJECT_CONTENT = {
   },
   pages: [
     {
-      id: "home", figmaNode: "92:2", label: "Home", title: "Robot Heist", kind: "blog"
+      id: "home", figmaNode: "92:2", label: "Home", title: "Robot Heist", kind: "blog",
+      hero: {
+        title: "Robot Heist",
+        tagline: "One hacker. One brawler. One very bad day",
+        panels: [
+          { src: "assets/comic/hero-voxer-main.webp", alt: "Voxer, a heavy red and white robot, stands in a dark blue station corridor with glowing ceiling lights.", caption: "Voxer // Heavy", sfx: "● REC", main: true },
+          { src: "assets/comic/hero-irebot.webp", alt: "Irebot, a dark navy angular robot, lunges through a cyan-lit hallway.", caption: "Irebot // Hostile", sfx: "" },
+          { src: "assets/comic/hero-faceoff.webp", alt: "Voxer and Irebot face off in front of a glowing window.", caption: "Contact", sfx: "ALERT" }
+        ]
+      }
     },
     {
       id: "script", figmaNode: "759:5", label: "Script", title: "Script", kind: "script",

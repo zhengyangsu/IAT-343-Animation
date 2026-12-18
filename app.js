@@ -60,6 +60,22 @@
       </section>`;
   }
 
+  function renderHero(hero) {
+    if (!hero) return "";
+    const panels = hero.panels.map((panel) => `
+      <figure class="comic-panel${panel.main ? " is-main" : ""}">
+        <img src="${escapeHTML(panel.src)}" alt="${escapeHTML(panel.alt)}" loading="eager">
+        ${panel.caption ? `<figcaption class="comic-caption">${escapeHTML(panel.caption)}</figcaption>` : ""}
+        ${panel.sfx ? `<span class="comic-sfx" aria-hidden="true">${escapeHTML(panel.sfx)}</span>` : ""}
+      </figure>`).join("");
+    return `<section class="comic-hero" aria-label="Robot Heist comic panels">
+      <div class="comic-page">
+        ${panels}
+        <div class="comic-title"><strong>${escapeHTML(hero.title)}</strong><span>${escapeHTML(hero.tagline || "")}</span></div>
+      </div>
+    </section>`;
+  }
+
   function renderConcepts(page) {
     const concepts = page.concepts.map((item) => `
       <article class="concept-card">
@@ -94,11 +110,11 @@
         const sortedPosts = [...blog.posts].sort((a, b) =>
           Date.parse(b.date) - Date.parse(a.date)
         );
-        content.innerHTML = `<section class="blog-section">
+        content.innerHTML = `${renderHero(page.hero)}<section class="blog-section">
           <h2 class="content-heading">${escapeHTML(blog.title || "Blog")}</h2>
           <p class="blog-intro">${escapeHTML(blog.intro || "")}</p>
           <div class="blog-list">${sortedPosts.map((post) => `
-            <article class="blog-post">
+            <article class="blog-post" data-tag="${escapeHTML(post.tag || "")}">
               ${post.src ? mediaMarkup({ src: post.src, alt: post.alt, label: post.title }, "blog-art") : ""}
               <div class="blog-body">
                 <p class="section-kicker">${escapeHTML([post.tag, post.date].filter(Boolean).join(" · "))}</p>

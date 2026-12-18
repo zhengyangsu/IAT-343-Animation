@@ -17,7 +17,7 @@
   --cut-sm: 8px;
   --outer-gap: clamp(10px, 2.4vw, 34px);
   --display: "Rajdhani", "Bahnschrift", "Arial Narrow", sans-serif;
-  --mono: "Share Tech Mono", ui-monospace, Menlo, Consolas, monospace;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
   --chamfer: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut)));
   --chamfer-sm: polygon(0 0, calc(100% - var(--cut-sm)) 0, 100% var(--cut-sm), 100% 100%, var(--cut-sm) 100%, 0 calc(100% - var(--cut-sm)));
   font-family: var(--display);

@@ -114,9 +114,9 @@ a { color: inherit; }
   font-size: .98em; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
 }
 .project-info .info-group:first-of-type li:nth-child(1) { background: var(--red); color: #fff; }
-.project-info .info-group:first-of-type li:nth-child(2) { background: var(--cyan); }
-.project-info .info-group:first-of-type li:nth-child(3) { background: var(--magenta); color: #fff; }
-.project-info .info-group:first-of-type li:nth-child(4) { background: var(--yellow); }
+.project-info .info-group:first-of-type li:nth-child(2) { background: #6fe04a; }
+.project-info .info-group:first-of-type li:nth-child(3) { background: #4a1f8c; color: #fff; }
+.project-info .info-group:first-of-type li:nth-child(4) { background: #ff7a1a; }
 .project-info .info-group:last-of-type li { color: var(--text); background: transparent; box-shadow: inset 0 0 0 1px var(--line); font-weight: 500; letter-spacing: .06em; clip-path: none; }
 
 /* ---------- Scroll area ---------- */

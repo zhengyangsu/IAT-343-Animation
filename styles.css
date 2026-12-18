@@ -333,3 +333,18 @@ a { color: inherit; }
 }
 @media (max-width: 700px) { .blog-post { grid-template-columns: minmax(0, 1fr); } .blog-art { order: 0; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* ---------- Lightbox ---------- */
+.lightbox { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: clamp(14px, 3vw, 40px); background: rgba(2, 3, 5, .92); animation: boot .25s steps(5) both; }
+.lightbox[hidden] { display: none; }
+.lightbox-open { overflow: hidden; }
+.lightbox-figure { display: grid; justify-items: center; gap: 12px; max-width: 100%; margin: 0; }
+.lightbox-figure img { display: block; max-width: min(94vw, 1600px); max-height: 80vh; width: auto; height: auto; background: #fff; border: 1px solid var(--cyan); box-shadow: 0 0 40px rgba(0, 240, 255, .25); }
+.lightbox-figure figcaption { max-width: 80ch; color: var(--muted); font-family: var(--mono); font-size: 12px; line-height: 1.5; text-align: center; }
+.lightbox-close {
+  position: absolute; top: clamp(12px, 2.5vw, 28px); right: clamp(12px, 2.5vw, 28px); padding: 8px 20px; border: 0; cursor: pointer;
+  color: #000; background: var(--yellow); clip-path: var(--chamfer-sm);
+  font-family: var(--display); font-size: 16px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+}
+.lightbox-close:hover, .lightbox-close:focus-visible { background: var(--red); color: #fff; outline: none; }
+.media-link { cursor: zoom-in; }

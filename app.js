@@ -199,6 +199,54 @@
     }
   }
 
+  // ---- Lightbox: open images in place instead of a new tab ----
+  const lightbox = document.createElement("div");
+  lightbox.className = "lightbox";
+  lightbox.hidden = true;
+  lightbox.setAttribute("role", "dialog");
+  lightbox.setAttribute("aria-modal", "true");
+  lightbox.setAttribute("aria-label", "Image viewer");
+  lightbox.innerHTML = `<button class="lightbox-close" type="button" aria-label="Close image">✕ Close</button>
+    <figure class="lightbox-figure"><img alt=""><figcaption></figcaption></figure>`;
+  document.body.appendChild(lightbox);
+  const lightboxImg = lightbox.querySelector("img");
+  const lightboxCaption = lightbox.querySelector("figcaption");
+  const lightboxClose = lightbox.querySelector(".lightbox-close");
+  let lastFocus = null;
+
+  function openLightbox(link) {
+    const img = link.querySelector("img");
+    lastFocus = link;
+    lightboxImg.src = link.getAttribute("href");
+    lightboxImg.alt = img?.alt || "";
+    const description = link.closest("figure")?.querySelector(".media-description")?.textContent || img?.alt || "";
+    lightboxCaption.textContent = description;
+    lightbox.hidden = false;
+    document.body.classList.add("lightbox-open");
+    lightboxClose.focus();
+  }
+
+  function closeLightbox() {
+    if (lightbox.hidden) return;
+    lightbox.hidden = true;
+    lightboxImg.removeAttribute("src");
+    document.body.classList.remove("lightbox-open");
+    if (lastFocus && document.contains(lastFocus)) lastFocus.focus();
+  }
+
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest(".media-link");
+    if (link && !event.defaultPrevented && event.button === 0 && !(event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)) {
+      event.preventDefault();
+      openLightbox(link);
+    }
+  });
+  lightbox.addEventListener("click", (event) => {
+    if (event.target === lightbox || event.target.closest(".lightbox-close")) closeLightbox();
+  });
+  document.addEventListener("keydown", (event) => { if (event.key === "Escape") closeLightbox(); });
+  window.addEventListener("hashchange", closeLightbox);
+
   renderSidebar();
   window.addEventListener("hashchange", renderPage);
   renderPage();

@@ -27,7 +27,7 @@ window.BLOG = {
     date: "Oct 19, 2026",
     tag: "Concepts",
     text: "We sketched five designs for the heist: Voxer, Linax, Irebot, and two Sentrybot variants. Voxer is the heavy brawler, Linax is the nimble hacker, and Irebot is a deadly match for Voxer.",
-    src: "assets/concepts/Voxer.jpg",
+    src: "assets/concepts/web/Voxer.jpg",
     alt: "Front view sketch of a broad-shouldered, gray bipedal robot with heavy armor."
   },
   {

@@ -59,7 +59,7 @@ a { color: inherit; }
   background:
     repeating-linear-gradient(0deg, rgba(0, 0, 0, .22) 0 1px, transparent 1px 3px),
     radial-gradient(ellipse at center, transparent 60%, rgba(0, 0, 0, .45));
-  mix-blend-mode: multiply;
+  
 }
 .site-frame > * { position: relative; z-index: 1; }
 /* HUD corner marks */
@@ -126,7 +126,7 @@ a { color: inherit; }
 .page-content::-webkit-scrollbar-thumb { background: var(--yellow); }
 .page-content > * { animation: boot .5s steps(8) both; }
 
-@keyframes boot { 0% { opacity: 0; transform: translateX(-8px); filter: blur(3px); } 60% { opacity: .8; transform: translateX(3px); } 100% { opacity: 1; transform: none; filter: none; } }
+@keyframes boot { 0% { opacity: 0; transform: translateX(-8px); } 60% { opacity: .8; transform: translateX(3px); } 100% { opacity: 1; transform: none; } }
 @keyframes glitch {
   0% { transform: translate(0); } 20% { transform: translate(-3px, 1px); } 40% { transform: translate(3px, -1px); }
   60% { transform: translate(-2px, 0); } 80% { transform: translate(2px, 1px); } 100% { transform: translate(0); }
@@ -158,8 +158,8 @@ a { color: inherit; }
 .comic-panel:nth-child(2) { animation-delay: .1s; }
 .comic-panel:nth-child(3) { animation-delay: .2s; }
 .comic-panel.is-main { grid-row: 1 / span 2; min-height: 320px; }
-.comic-panel img { display: block; width: 100%; height: 100%; object-fit: cover; filter: saturate(1.15) contrast(1.05); transition: transform .8s ease, filter .3s ease; }
-.comic-panel:hover img { transform: scale(1.04); filter: saturate(1.3) contrast(1.1) hue-rotate(-6deg); }
+.comic-panel img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .8s ease; }
+.comic-panel:hover img { transform: scale(1.04); }
 /* chromatic edge + scanlines on the art */
 .comic-panel::after {
   content: ""; position: absolute; inset: 0; pointer-events: none;

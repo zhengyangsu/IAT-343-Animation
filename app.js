@@ -64,7 +64,7 @@
     if (!hero) return "";
     const panels = hero.panels.map((panel) => `
       <figure class="comic-panel${panel.main ? " is-main" : ""}">
-        <img src="${escapeHTML(panel.src)}" alt="${escapeHTML(panel.alt)}" loading="eager">
+        <a class="media-link" href="${escapeHTML(panel.src)}" aria-label="Open full-size image: ${escapeHTML(panel.caption || panel.alt)}"><img src="${escapeHTML(panel.src)}" alt="${escapeHTML(panel.alt)}" loading="eager"></a>
         ${panel.caption ? `<figcaption class="comic-caption">${escapeHTML(panel.caption)}</figcaption>` : ""}
         ${panel.sfx ? `<span class="comic-sfx" aria-hidden="true">${escapeHTML(panel.sfx)}</span>` : ""}
       </figure>`).join("");

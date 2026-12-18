@@ -33,11 +33,11 @@ window.PROJECT_CONTENT = {
     {
       id: "concepts", figmaNode: "759:18", label: "Char/Enviro Concepts", title: "Char/Enviro Concepts", kind: "concepts",
       concepts: [
-        { title: "Floating Sentrybot", text: "Generic robot soldiers that exist to be beaten up by Voxer.", src: "assets/concepts/web/Floating_SentryBot.jpg", alt: "Concept sheet showing a white flying one-eyed drone and a red-and-white single-wheel sentrybot." },
         { title: "Voxer", text: "Heavy set robot proficient in hand-to-hand combat.", src: "assets/concepts/web/Voxer.jpg", alt: "Front view sketch of a broad-shouldered, gray bipedal robot with heavy armor." },
-        { title: "Linax", text: "Nimble and youthful robot. The brain to Voxer’s brawn.", src: "assets/concepts/web/Linax.jpg", alt: "Sketch of a slim white robot with green panels, a small screen, and pointed ear-like antennae." },
         { title: "Irebot", text: "An intimidating and deadly fighter. A suitable match for Voxer.", src: "assets/concepts/web/Irebot.jpg", alt: "Sketch of a tall angular gray robot with a narrow red eye and blade-like armor." },
-        { title: "Bipedal Sentrybot", text: "For this version, we imagined the setting would consist only of bipedal robots.", src: "assets/concepts/web/Bipedal_SentryBot.jpg", alt: "Sketch of a slender bipedal security robot with an orange face panel and long limbs." }
+        { title: "Linax", text: "Nimble and youthful robot. The brain to Voxer’s brawn.", src: "assets/concepts/web/Linax.jpg", alt: "Sketch of a slim white robot with green panels, a small screen, and pointed ear-like antennae." },
+        { title: "Bipedal Sentrybot", text: "For this version, we imagined the setting would consist only of bipedal robots.", src: "assets/concepts/web/Bipedal_SentryBot.jpg", alt: "Sketch of a slender bipedal security robot with an orange face panel and long limbs." },
+        { title: "Floating Sentrybot", text: "Generic robot soldiers that exist to be beaten up by Voxer.", src: "assets/concepts/web/Floating_SentryBot.jpg", alt: "Concept sheet showing a white flying one-eyed drone and a red-and-white single-wheel sentrybot." }
       ],
       precedents: {
         citation: "Pennacchioli, G. (Director). (2019, March 15). Blind Spot (Season 1, Episode 15) [TV series episode]. In Love, Death & Robots. Netflix. https://www.imdb.com/title/tt9788512/",

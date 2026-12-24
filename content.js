@@ -88,7 +88,7 @@ window.PROJECT_CONTENT = {
     {
       id: "renders", figmaNode: null, label: "Final", title: "Final", kind: "placeholder",
       showComingSoon: false,
-      video: { title: "Final Animation", youtubeId: "VkTSmkCwusQ" }
+      video: { title: "Final Animation", youtubeId: "1cH9k-DW5JE" }
     }
   ]
 };
